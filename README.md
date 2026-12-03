@@ -5,6 +5,13 @@ Reliable web data extractors, published on the [Apify Store](https://apify.com/b
 Every tool runs in the cloud, needs no login or browser on your side, and you pay only for the results you get (pay per result, with free Apify credit to try).
 Output: JSON, CSV, Excel or API, ready for spreadsheets, databases, n8n, Make, Zapier or your own code.
 
+## Code examples (Python, JS, curl, MCP)
+
+- [youtube-transcript-api-llm](https://github.com/harborsift/youtube-transcript-api-llm): YouTube transcripts as Markdown and RAG chunks with timestamp links
+- [reddit-api-alternative-llm](https://github.com/harborsift/reddit-api-alternative-llm): Reddit posts and comment threads without login or API key
+- [amazon-product-data-api](https://github.com/harborsift/amazon-product-data-api): Amazon prices, "Customers say", Best Sellers on 21 marketplaces
+- [nz-supermarket-prices-api](https://github.com/harborsift/nz-supermarket-prices-api): Woolworths NZ, New World and PAK'nSAVE prices in one run
+
 ## Jobs & hiring
 
 | Tool | What you get |
